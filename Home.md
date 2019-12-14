@@ -4,6 +4,9 @@
 3. Spring Test
 4. Spring Security
 5. Spring Cloud
+6. Spring boot App using Gradle
+6. Spring boot App using Gradle with Swagger Documentation
+6. Spring boot App on Docker
 
 References:
 * http://www.littlebigextra.com/use-spring-profiles-docker-containers/
